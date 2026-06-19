@@ -82,7 +82,7 @@ export default function Footer() {
             <div className="relative h-[380px] sm:h-[420px] w-full rounded-3xl overflow-hidden border border-zinc-800 shadow-2xl">
               
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.4674062562547!2d66.972322!3d24.881223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33fccf8dbbb3f%3A0xe67c067d0d0e1bba!2sShershah%20Village%20Karachi!5e0!3m2!1sen!2s!4v1716000000000!5m2!1sen!2s"
+                src="https://maps.google.com/maps?q=Karachi,Pakistan&z=12&output=embed"
                 className="absolute inset-0 h-full w-full border-0"
                 style={{ border: 0 }}
                 allowFullScreen
